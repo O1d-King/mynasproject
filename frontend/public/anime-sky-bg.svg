@@ -1,0 +1,53 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1600" height="1200" fill="url(#bg)"/>
+<circle cx="1260" cy="210" r="110" fill="url(#moon)" fill-opacity="0.92"/>
+<circle cx="1260" cy="210" r="150" fill="url(#moonGlow)" fill-opacity="0.36"/>
+<path d="M0 703C171 636 287 620 453 667C585 704 698 771 847 766C1000 761 1114 649 1264 649C1396 649 1495 691 1600 739V1200H0V703Z" fill="url(#cloud1)" fill-opacity="0.72"/>
+<path d="M0 826C190 756 366 778 528 844C663 899 819 936 989 910C1161 885 1293 799 1434 781C1499 772 1553 777 1600 789V1200H0V826Z" fill="url(#cloud2)" fill-opacity="0.82"/>
+<path d="M0 964C158 929 299 927 465 983C603 1030 763 1078 939 1054C1142 1026 1305 921 1468 902C1518 896 1562 897 1600 901V1200H0V964Z" fill="url(#city)" fill-opacity="0.95"/>
+<g fill="#FFF7FC" fill-opacity="0.9">
+<circle cx="193" cy="143" r="3.5"/>
+<circle cx="287" cy="220" r="2.2"/>
+<circle cx="390" cy="123" r="2.6"/>
+<circle cx="575" cy="174" r="2.8"/>
+<circle cx="671" cy="88" r="3.1"/>
+<circle cx="755" cy="236" r="2.1"/>
+<circle cx="915" cy="136" r="2.5"/>
+<circle cx="1033" cy="103" r="2.7"/>
+<circle cx="1458" cy="127" r="2.9"/>
+</g>
+<g opacity="0.72">
+<path d="M196 315C210 300 234 297 247 313C259 327 252 350 235 360C217 350 186 343 184 323C183 314 188 308 196 315Z" fill="#FFD1E8"/>
+<path d="M368 440C380 429 402 430 411 444C419 458 412 475 395 482C380 474 356 469 354 451C354 444 359 437 368 440Z" fill="#FFD8F0"/>
+<path d="M1438 336C1452 321 1476 318 1489 334C1501 348 1494 371 1477 381C1459 371 1428 364 1426 344C1425 335 1430 329 1438 336Z" fill="#FFC7E1"/>
+<path d="M1245 470C1258 456 1280 454 1291 468C1300 481 1292 500 1275 507C1259 499 1232 492 1231 475C1230 467 1236 460 1245 470Z" fill="#FFE0F2"/>
+</g>
+<defs>
+<linearGradient id="bg" x1="800" y1="0" x2="800" y2="1200" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8DB6FF"/>
+<stop offset="0.42" stop-color="#D8C1FF"/>
+<stop offset="0.75" stop-color="#FFD6EB"/>
+<stop offset="1" stop-color="#FFF5ED"/>
+</linearGradient>
+<radialGradient id="moon" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1260 210) rotate(90) scale(110)">
+<stop stop-color="#FFFDFB"/>
+<stop offset="1" stop-color="#FFEED3"/>
+</radialGradient>
+<radialGradient id="moonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1260 210) rotate(90) scale(150)">
+<stop stop-color="#FFF7FC"/>
+<stop offset="1" stop-color="#FFF7FC" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cloud1" x1="800" y1="649" x2="800" y2="1200" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F7EEFF"/>
+<stop offset="1" stop-color="#F5E7FF" stop-opacity="0.4"/>
+</linearGradient>
+<linearGradient id="cloud2" x1="800" y1="781" x2="800" y2="1200" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF8FF"/>
+<stop offset="1" stop-color="#FFF0F6" stop-opacity="0.52"/>
+</linearGradient>
+<linearGradient id="city" x1="800" y1="902" x2="800" y2="1200" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8563A8"/>
+<stop offset="1" stop-color="#554078"/>
+</linearGradient>
+</defs>
+</svg>

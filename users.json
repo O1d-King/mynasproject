@@ -1,0 +1,14 @@
+[
+  {
+    "id": "testv",
+    "username": "testv",
+    "password": "$2a$10$HWPLatpTW/iHp73.nZQBweh36ZG0pYbWfb0T8pH9eeQn9GCxUhAOu",
+    "home_dir": "storage\\testv"
+  },
+  {
+    "id": "wangzhao",
+    "username": "wangzhao",
+    "password": "123456",
+    "home_dir": "storage\\wangzhao"
+  }
+]

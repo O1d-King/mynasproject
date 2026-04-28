@@ -1,0 +1,40 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" rx="36" fill="url(#panelBg)"/>
+<circle cx="962" cy="184" r="138" fill="url(#softGlow)" fill-opacity="0.68"/>
+<circle cx="1001" cy="220" r="76" fill="#FFF4FB" fill-opacity="0.82"/>
+<path d="M62 654C190 587 284 553 418 567C523 578 594 640 704 650C800 659 915 621 1020 588C1087 567 1144 555 1200 548V800H0V678C23 672 43 664 62 654Z" fill="url(#wave1)" fill-opacity="0.85"/>
+<path d="M0 732C147 673 284 664 430 712C562 755 678 788 819 780C966 771 1074 717 1200 684V800H0V732Z" fill="url(#wave2)" fill-opacity="0.92"/>
+<g opacity="0.9">
+<path d="M188 214C202 198 228 194 241 211C254 227 247 252 228 262C209 251 178 245 176 224C175 215 180 208 188 214Z" fill="#FFD3E8"/>
+<path d="M294 150C306 138 325 136 336 149C345 160 340 178 325 186C311 178 287 173 286 158C285 151 289 145 294 150Z" fill="#FFF2F8"/>
+<path d="M789 130C802 116 826 114 838 130C849 144 842 167 824 177C807 167 778 161 777 141C776 133 781 126 789 130Z" fill="#FFDCEF"/>
+<path d="M924 512C938 498 962 497 974 512C985 526 978 548 960 558C943 548 914 541 913 522C912 514 917 507 924 512Z" fill="#FFE8F6"/>
+</g>
+<g fill="#FFFFFF" fill-opacity="0.76">
+<circle cx="154" cy="100" r="3"/>
+<circle cx="242" cy="84" r="2.2"/>
+<circle cx="372" cy="120" r="2.5"/>
+<circle cx="516" cy="74" r="2.7"/>
+<circle cx="684" cy="108" r="2.3"/>
+<circle cx="1110" cy="132" r="2.6"/>
+</g>
+<defs>
+<linearGradient id="panelBg" x1="600" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E8EEFF"/>
+<stop offset="0.42" stop-color="#F3E6FF"/>
+<stop offset="1" stop-color="#FFE3F1"/>
+</linearGradient>
+<radialGradient id="softGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(962 184) rotate(90) scale(138)">
+<stop stop-color="#FFFFFF"/>
+<stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wave1" x1="600" y1="548" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFFFF"/>
+<stop offset="1" stop-color="#FDF3FA"/>
+</linearGradient>
+<linearGradient id="wave2" x1="600" y1="684" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D7C7FF"/>
+<stop offset="1" stop-color="#FFCEE4"/>
+</linearGradient>
+</defs>
+</svg>
